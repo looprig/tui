@@ -91,7 +91,7 @@ first permission gate.
 
 ## Building & testing
 
-The Go baseline is 1.26.9. Dependencies are pinned by `go.mod`/`go.sum`, not
+The Go baseline is 1.26.11. Dependencies are pinned by `go.mod`/`go.sum`, not
 vendored. Verify standalone against the pinned modules:
 
 ```sh
